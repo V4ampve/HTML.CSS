@@ -1,0 +1,40 @@
+  * {
+margin: 0;
+  }
+  #title1 {
+    margin: 20px;
+        border: solid 5px rgb(161, 97, 161);
+        padding : 10px;
+        background-color:lightgreen;
+        width: 720px;
+        height: 150px;
+        margin-bottom: 20px;
+       text-align: center;
+    }
+    #title2 {
+        margin: 20px;
+        border: solid 5px rgb(161, 97, 161);
+        padding : 10px;
+        background-color:lightblue;
+        width: 720px;
+        height: 150px;
+        margin-top: 20px; 
+        text-align: center;  
+    }
+  h2 {
+        color: blue;
+    }
+    p {
+        color: rgb(175, 84, 99);
+        font-size: 30px;
+    }
+    #pSite1 {
+        color: red;
+        font-size: 20px;
+    
+    }
+    #pSite2 {
+        color: green;
+        font-size: 25px;
+        font-style: italic;
+    }
